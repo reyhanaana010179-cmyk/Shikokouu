@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <title>Cavvah Fawaz Azariah Nabila</title>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <!-- Iframe to display TikTok videos -->
+            <iframe id="tiktokFrame" src="" width="325" height="575" frameborder="0" allowfullscreen></iframe>
+
+            <div class="button-card">
+                <button data-url="https://www.tiktok.com/embed/7349610693278141702">
+                    Video 1
+                </button>
+
+                <button data-url="https://www.tiktok.com/embed/7241948681191132422">
+                    Video 2
+                </button>
+
+                <button data-url="https://www.tiktok.com/embed/7346469305049009450">
+                    Video 3
+                </button>
+            </div> 
+        </div>
+    </div>
+
+    <script>
+        const buttons = document.querySelectorAll('button');
+        const frame = document.getElementById('tiktokFrame');
+
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                const videoUrl = button.getAttribute('data-url');
+                frame.src = videoUrl;
+            });
+        });
+    </script>
+</body>
+</html>
